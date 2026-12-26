@@ -1,0 +1,74 @@
+{
+  "status": "data-ingestion-only",
+  "note": "Original raw responses cached and verified in runtime; this manifest records digests and coverage, not raw snapshots or a backtest.",
+  "snapshots": [
+    {
+      "source": "espn-injuries",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
+      "retrieved_at_utc": "2026-12-26T03:39:36.327493+00:00",
+      "sha256": "06ac11282850a0b7d43fdc496fe043f354340b0f7b66100bc0ed9b35a7a5b352",
+      "bytes": 1233177,
+      "accepted": 110,
+      "quarantined": 0,
+      "warnings": []
+    },
+    {
+      "source": "espn-scoreboard",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261226&limit=100",
+      "retrieved_at_utc": "2026-12-26T03:39:29.819828+00:00",
+      "sha256": "825cfcd325a9a3ea784225350d307b7706f7b5a95f5e4f89dd34f2d61dd2ecf5",
+      "bytes": 154521,
+      "accepted": 8,
+      "quarantined": 0,
+      "warnings": []
+    },
+    {
+      "source": "nba-game-log",
+      "url": "https://stats.nba.com/stats/leaguegamelog?Counter=0&Direction=ASC&LeagueID=00&PlayerOrTeam=T&Season=2024-25&SeasonType=Regular+Season&Sorter=DATE",
+      "retrieved_at_utc": "2026-12-26T03:39:40.316644+00:00",
+      "sha256": "02279acf16f817b1baa6b9381723ea956931d2d7ec3b54cba8228ddd3173e5f1",
+      "bytes": 390900,
+      "season": "2024-25",
+      "accepted": 1225,
+      "quarantined": 5,
+      "warnings": [
+        "game 0022400147: both rows marked away; quarantined until venue/home designation independently verified",
+        "game 0022401230: both rows marked away; quarantined until venue/home designation independently verified",
+        "game 0022401229: both rows marked away; quarantined until venue/home designation independently verified",
+        "game 0022400621: both rows marked away; quarantined until venue/home designation independently verified",
+        "game 0022400633: both rows marked away; quarantined until venue/home designation independently verified"
+      ]
+    },
+    {
+      "source": "nba-game-log",
+      "url": "https://stats.nba.com/stats/leaguegamelog?Counter=0&Direction=ASC&LeagueID=00&PlayerOrTeam=T&Season=2025-26&SeasonType=Regular+Season&Sorter=DATE",
+      "retrieved_at_utc": "2026-12-26T03:39:45.690762+00:00",
+      "sha256": "5ce152c87cea6e6f0ae542790cd03654c6a4d3834b706ef649651b74fc1d664e",
+      "bytes": 391239,
+      "season": "2025-26",
+      "accepted": 1225,
+      "quarantined": 5,
+      "warnings": [
+        "game 0022500147: both rows marked away; quarantined until venue/home designation independently verified",
+        "game 0022501229: both rows marked away; quarantined until venue/home designation independently verified",
+        "game 0022501230: both rows marked away; quarantined until venue/home designation independently verified",
+        "game 0022500578: both rows marked away; quarantined until venue/home designation independently verified",
+        "game 0022500602: both rows marked away; quarantined until venue/home designation independently verified"
+      ]
+    },
+    {
+      "source": "nba-game-log",
+      "url": "https://stats.nba.com/stats/leaguegamelog?Counter=0&Direction=ASC&LeagueID=00&PlayerOrTeam=T&Season=2026-27&SeasonType=Regular+Season&Sorter=DATE",
+      "retrieved_at_utc": "2026-12-26T03:39:50.428758+00:00",
+      "sha256": "b8990fa42cfd1f18bde94ca4d5c174fa3115ba92d2c269e820d244da495729c6",
+      "bytes": 145360,
+      "season": "2026-27",
+      "accepted": 454,
+      "quarantined": 2,
+      "warnings": [
+        "game 0022600189: both rows marked away; quarantined until venue/home designation independently verified",
+        "game 0022600013: missing both final result flags; quarantined as unconfirmed"
+      ]
+    }
+  ]
+}
